@@ -1,133 +1,94 @@
 [
   {
     "id": "e1",
-    "slug": "new-year-mochitsuki-2026-01",
-    "title": "New Year Mochitsuki",
-    "date": "2026-01-10",
-    "time": "11:00 AM – 2:00 PM",
-    "location": "Charlotte, NC",
-    "summary": "Pounding mochi together to ring in the new year.",
-    "details": "Our New Year tradition: mochi pounding, zōni, and catching up after the holidays.",
-    "poster": "",
+    "slug": "japanfest-2026-09",
+    "title": "JapanFest 2026",
+    "date": "2026-09-19",
+    "dateLabel": "",
+    "time": "Sat–Sun, Sept. 19–20",
+    "location": "Gas South Convention Center, Duluth, GA",
+    "summary": "Our booth at JapanFest, sharing the JET experience with future applicants.",
+    "details": "JETAASE volunteers staffed our booth at JapanFest in Duluth all weekend, sharing their JET Programme stories and memorabilia with prospective applicants, alumni, and the community.\n\nVisitors also helped us choose our new mascot: river otter vs. opossum. Thank you to everyone who volunteered or stopped by!",
+    "poster": "/images/uploads/events/japanfest-booth-20261210-7e1b1b6f.jpg",
     "rsvpUrl": "",
-    "photos": [],
+    "photos": [
+      {
+        "id": "ph1796947200000-0",
+        "src": "/images/uploads/events/japanfest-booth-20261210-7e1b1b6f.jpg",
+        "caption": ""
+      }
+    ],
     "photoCredit": "",
     "order": 1
   },
   {
     "id": "e2",
-    "slug": "spring-ramen-crawl-2026-04",
-    "title": "Spring Ramen Crawl",
-    "date": "2026-04-18",
-    "time": "6:00 PM",
-    "location": "Greenville, SC",
-    "summary": "Three shops, one night, a lot of noodles.",
-    "details": "We visited three of Greenville's ramen shops in one evening.",
-    "poster": "",
+    "slug": "japanfest-nijikai-2026-09",
+    "title": "Post-JapanFest Nijikai",
+    "date": "2026-09-19",
+    "dateLabel": "",
+    "time": "7:00 PM",
+    "location": "Fumi Hibachi & Sushi, Duluth, GA",
+    "summary": "Our annual after-party to keep the JapanFest festivities going.",
+    "details": "Our annual post-JapanFest nijikai brought JET alumni, friends, and members of the Japanese community from across the Southeast together for dinner.\n\nThank you to everyone who joined us. We hope to see you next year!",
+    "poster": "/images/uploads/events/japanfest-nijikai-20261210-5cf33e65.jpg",
     "rsvpUrl": "",
-    "photos": [],
+    "photos": [
+      {
+        "id": "ph1796947200000-1",
+        "src": "/images/uploads/events/japanfest-nijikai-20261210-5cf33e65.jpg",
+        "caption": ""
+      }
+    ],
     "photoCredit": "",
     "order": 2
   },
   {
     "id": "e3",
-    "slug": "hanami-riverside-walk-2026-06",
-    "title": "Hanami Riverside Walk",
-    "date": "2026-06-06",
-    "time": "10:00 AM",
-    "location": "Savannah, GA",
-    "summary": "A slow morning walk along the river.",
-    "details": "A relaxed walk along the Savannah riverfront, followed by lunch.",
-    "poster": "",
+    "slug": "jasg-x-jetaase-undokai-2026-10",
+    "title": "JASG x JETAASE Undokai",
+    "date": "2026-10-17",
+    "dateLabel": "",
+    "time": "1:00 – 3:00 PM",
+    "location": "Lynwood Park, Atlanta, GA",
+    "summary": "A Japanese school sports day, with the Japan-America Society of Georgia.",
+    "details": "We brought the spirit of undokai (運動会) to Atlanta with the Japan-America Society of Georgia! Everyone split into the Red Team (紅組) and White Team (白組) for tamaire (玉入れ), tug of war (綱引き), relays, and plenty of cheering, starting with Radio Taiso (ラジオ体操) to warm up.\n\nThank you to everyone who came out. We hope to see you again next year!",
+    "poster": "/images/uploads/events/jasg-x-jetaase-undokai-20261210-669ade90.jpg",
     "rsvpUrl": "",
-    "photos": [],
+    "photos": [
+      {
+        "id": "ph1796947200000-2",
+        "src": "/images/uploads/events/jasg-x-jetaase-undokai-20261210-1057090b.jpg",
+        "caption": ""
+      },
+      {
+        "id": "ph1796947200000-3",
+        "src": "/images/uploads/events/jasg-x-jetaase-undokai-20261210-c425d2fd.jpg",
+        "caption": ""
+      },
+      {
+        "id": "ph1796947200000-4",
+        "src": "/images/uploads/events/jasg-x-jetaase-undokai-20261210-20dd575c.jpg",
+        "caption": ""
+      }
+    ],
     "photoCredit": "",
     "order": 3
   },
   {
     "id": "e4",
-    "slug": "natsumatsuri-summer-picnic-2026-08",
-    "title": "Ramen Rendezvous",
-    "date": "2026-08-09",
-    "time": "2:00 – 6:00 PM",
-    "location": "Various",
-    "summary": "Eat ramen with your local JETAASE members",
-    "details": "Come eat ramen with us at a location near you! \n\nNorth Carolina: \n[address]\n\nSouth Carolina: \n[address]\n\nGeorgia: \n[address]\n\nAlabama: \n[address]",
-    "poster": "/images/uploads/events/natsumatsuri-summer-picnic-20261009-3a209094.jpg",
-    "rsvpUrl": "https://docs.google.com/forms/d/1ez9pFVwA8k0KCIQICPpnx8J7bNYFn1rk0EI0mW4mfvo/edit",
-    "photos": [
-      {
-        "id": "ph1791553645127-0",
-        "src": "/images/uploads/events/natsumatsuri-summer-picnic-20261009-6434a207.jpg",
-        "caption": ""
-      },
-      {
-        "id": "ph1791553645127-1",
-        "src": "/images/uploads/events/natsumatsuri-summer-picnic-20261009-d9aac360.jpg",
-        "caption": ""
-      }
-    ],
+    "slug": "shinnenkai-2027-01",
+    "title": "Shinnenkai",
+    "date": "2027-01-31",
+    "dateLabel": "Date TBA",
+    "time": "December or January",
+    "location": "Location TBA",
+    "summary": "Ring in the new year with fellow JET alumni.",
+    "details": "Join us for our Shinnenkai (新年会), a New Year party to kick off 2027 with JET alumni and friends from across the Southeast.\n\nThe date and location are still being set. We'll share the details here and in the newsletter soon.",
+    "poster": "",
+    "rsvpUrl": "",
+    "photos": [],
     "photoCredit": "",
     "order": 4
-  },
-  {
-    "id": "e5",
-    "slug": "applying-to-jet-info-night-2026-10",
-    "title": "Applying to JET: Info Night",
-    "date": "2026-10-24",
-    "time": "8:00 PM",
-    "location": "Online",
-    "summary": "For prospective applicants, from alumni.",
-    "details": "Thinking about applying to JET? Alumni walk through the application, the interview, and what life on the program is really like.\n\nBring your questions.",
-    "poster": "/images/uploads/events/applying-to-jet-info-night-20261009-87989db1.jpg",
-    "rsvpUrl": "https://docs.google.com/forms/d/e/1FAIpQLSex6B5S9ab6M6H08SfVd_5fTTV8T2_RvWQS-5jg-hTkVIbwzw/viewform?usp=sharing&ouid=110890735726669716849",
-    "photos": [],
-    "photoCredit": "",
-    "order": 5
-  },
-  {
-    "id": "e6",
-    "slug": "monthly-nihongo-meetup-2026-11",
-    "title": "Monthly Nihongo Meetup",
-    "date": "2026-11-12",
-    "time": "6:30 PM",
-    "location": "Charlotte, NC",
-    "summary": "Japanese conversation practice, all levels welcome.",
-    "details": "Practice your Japanese over drinks. Every level is welcome, from beginners to near-native.",
-    "poster": "",
-    "rsvpUrl": "",
-    "photos": [],
-    "photoCredit": "",
-    "order": 6
-  },
-  {
-    "id": "e7",
-    "slug": "returnee-welcome-home-dinner-2026-11",
-    "title": "Returnee Welcome Home Dinner",
-    "date": "2026-11-21",
-    "time": "7:00 PM",
-    "location": "Raleigh, NC",
-    "summary": "Greeting the Southeast's newest returnees.",
-    "details": "Just back from Japan? Join us for an izakaya-style dinner to welcome this year's returnees home.",
-    "poster": "",
-    "rsvpUrl": "",
-    "photos": [],
-    "photoCredit": "",
-    "order": 7
-  },
-  {
-    "id": "e8",
-    "slug": "bonenkai-year-end-party-2026-12",
-    "title": "Bōnenkai Year-End Party",
-    "date": "2026-12-12",
-    "time": "7:00 PM",
-    "location": "Atlanta, GA",
-    "summary": "Forget the year's troubles, JET style.",
-    "details": "Our end-of-year party. Food, drinks, and a toast to the year.",
-    "poster": "",
-    "rsvpUrl": "",
-    "photos": [],
-    "photoCredit": "",
-    "order": 8
   }
 ]
