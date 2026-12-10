@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  experimental: {
+    agentUpgrade: "security",
+  },
   images: {
     // Only our own images under /images/ may be resized by next/image.
     localPatterns: [{ pathname: "/images/**", search: "" }],
