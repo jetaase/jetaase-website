@@ -6,7 +6,7 @@ import Poster from "@/components/Poster";
 import EventCard from "@/components/EventCard";
 import NewsletterPrompt from "@/components/NewsletterPrompt";
 import { readEvents, readPartnerEvents } from "@/lib/content";
-import { formatEventDate, splitEvents, todayInEastern, upcomingPartners } from "@/lib/events";
+import { eventDateText, formatEventDate, splitEvents, todayInEastern, upcomingPartners } from "@/lib/events";
 import { EVENTS_EMAIL, INSTAGRAM_URL } from "@/lib/site";
 import Button from "@/components/Button";
 import CalloutBox from "@/components/CalloutBox";
@@ -42,7 +42,7 @@ export default function EventsPage() {
             </div>
             <div className={styles.featuredBody}>
               <div className={styles.featuredDate}>
-                {[formatEventDate(next.date, "weekday"), next.time.toUpperCase()].filter(Boolean).join(" · ")}
+                {[eventDateText(next, "weekday"), next.time.toUpperCase()].filter(Boolean).join(" · ")}
               </div>
               <h2 className={styles.featuredTitle}>{next.title}</h2>
               {next.location && <div className={styles.featuredLocation}>{next.location}</div>}

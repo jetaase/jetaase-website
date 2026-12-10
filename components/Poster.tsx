@@ -6,11 +6,12 @@ import styles from "./Poster.module.css";
 export default function Poster({
   event, className, priority,
 }: {
-  event: Pick<JetaaseEvent, "poster" | "title" | "date">;
+  event: Pick<JetaaseEvent, "poster" | "title" | "date"> & { dateLabel?: string };
   className?: string;
   priority?: boolean; // above the fold: don't lazy-load
 }) {
-  const { month, day } = dateParts(event.date);
+  // With no date set yet, the blank poster reads "DATE / TBA".
+  const { month, day } = event.dateLabel?.trim() ? { month: "DATE", day: "TBA" } : dateParts(event.date);
   return (
     <div className={`${styles.frame} ${className ?? ""}`}>
       {event.poster ? (

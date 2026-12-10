@@ -13,6 +13,9 @@ export type JetaaseEvent = {
   slug: string; // set on first save, never changed, so shared links keep working
   title: string;
   date: string; // YYYY-MM-DD
+  // "" or text shown instead of the date, e.g. "Date TBA". The date still
+  // decides the order and when the event counts as past.
+  dateLabel: string;
   time: string; // free text, e.g. "2:00–6:00 PM"
   location: string; summary: string;
   details: string; // blank lines separate paragraphs
@@ -103,6 +106,16 @@ export function formatEventDate(date: string, style: "weekday" | "day" | "month"
   }
 }
 
+// The event's date as the site shows it: the stand-in text if there is one.
+export function eventDateText(
+  event: { date: string; dateLabel?: string },
+  style: "weekday" | "day" | "month" | "long",
+): string {
+  const label = (event.dateLabel ?? "").trim();
+  if (!label) return formatEventDate(event.date, style);
+  return style === "long" ? label : label.toUpperCase();
+}
+
 export function dateParts(date: string): { month: string; day: string } {
   if (!isValidDate(date)) return { month: "", day: "" };
   return { month: fmt(date, { month: "short" }).toUpperCase(), day: fmt(date, { day: "numeric" }) };
@@ -118,6 +131,7 @@ export function normalizeEvent(raw: Partial<JetaaseEvent>): JetaaseEvent {
     ...raw,
     photos: Array.isArray(raw.photos) ? raw.photos : [],
     photoCredit: raw.photoCredit ?? "",
+    dateLabel: raw.dateLabel ?? "",
   } as JetaaseEvent;
 }
 

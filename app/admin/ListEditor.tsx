@@ -367,7 +367,7 @@ export default function ListEditor<T extends Item>({
     const open = openIds.includes(it.id);
     const heading = cardHeading(it, itemLabel, titleKey);
     // Event lists are ordered by date, so show it while collapsed.
-    if (byDate && !heading.subtitle) heading.subtitle = formatEventDate(String(it.date ?? ""), "long") || undefined;
+    if (byDate && !heading.subtitle) heading.subtitle = String(it.dateLabel ?? "").trim() || formatEventDate(String(it.date ?? ""), "long") || undefined;
     return (
       <li key={it.id} id={`card-${it.id}`} className={`${styles.card} ${errorId === it.id ? styles.cardError : ""}`}>
         <div className={`${styles.cardHeader} ${open ? styles.cardHeaderOpen : ""}`}>

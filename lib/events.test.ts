@@ -2,6 +2,7 @@ import { describe, it, expect, vi, afterEach } from "vitest";
 import {
   isValidDate, todayInEastern, splitEvents, upcomingPartners,
   makeSlug, assignSlugs, formatEventDate, dateParts, toParagraphs, normalizeEvent, normalizePartner, photoCountLabel,
+  eventDateText,
 } from "./events";
 
 describe("isValidDate", () => {
@@ -128,6 +129,21 @@ describe("formatEventDate", () => {
   });
 });
 
+describe("eventDateText", () => {
+  it("formats the date when there's no stand-in text", () => {
+    expect(eventDateText({ date: "2026-10-03", dateLabel: "" }, "weekday")).toBe("SAT · OCT 03");
+    expect(eventDateText({ date: "2026-10-03" }, "long")).toBe("Saturday, October 3, 2026");
+  });
+  it("shows the stand-in text instead of the date, uppercased for the short styles", () => {
+    expect(eventDateText({ date: "2027-01-31", dateLabel: "Date TBA" }, "weekday")).toBe("DATE TBA");
+    expect(eventDateText({ date: "2027-01-31", dateLabel: "Date TBA" }, "month")).toBe("DATE TBA");
+    expect(eventDateText({ date: "2027-01-31", dateLabel: " Date TBA " }, "long")).toBe("Date TBA");
+  });
+  it("ignores stand-in text that is only spaces", () => {
+    expect(eventDateText({ date: "2026-10-03", dateLabel: "  " }, "day")).toBe("OCT 03");
+  });
+});
+
 describe("dateParts", () => {
   it("gives the short month and day number", () => {
     expect(dateParts("2026-10-03")).toEqual({ month: "OCT", day: "3" });
@@ -147,6 +163,7 @@ describe("normalizeEvent", () => {
     const e = normalizeEvent({ id: "e1", title: "T", date: "2026-01-01" });
     expect(e.photos).toEqual([]);
     expect(e.photoCredit).toBe("");
+    expect(e.dateLabel).toBe("");
   });
   it("replaces a non-array photos value", () => {
     expect(normalizeEvent({ id: "e1", photos: "oops" as unknown as [] }).photos).toEqual([]);

@@ -9,6 +9,10 @@ import ListEditor, { type Field } from "../ListEditor";
 const EVENT_FIELDS: Field[] = [
   { key: "title", label: "Event name", required: true },
   { key: "date", label: "Date", type: "date", required: true },
+  {
+    key: "dateLabel", label: "Date not set yet? (optional)", placeholder: "e.g. Date TBA",
+    hint: "Shown on the site instead of the date. Pick a rough date above so the event is listed in the right place, and clear this once the real date is set.",
+  },
   { key: "time", label: "Time", placeholder: "e.g. 2:00–6:00 PM" },
   { key: "location", label: "Location", placeholder: "e.g. Piedmont Park, Atlanta, GA or Online" },
   { key: "summary", label: "Short summary", placeholder: "One line for the event card" },
@@ -32,7 +36,7 @@ const PARTNER_FIELDS: Field[] = [
 
 // ListEditor fills in today's date for new items.
 const BLANK_EVENT: Omit<JetaaseEvent, "id" | "order"> = {
-  slug: "", title: "", date: "", time: "", location: "", summary: "", details: "", poster: "", rsvpUrl: "",
+  slug: "", title: "", date: "", dateLabel: "", time: "", location: "", summary: "", details: "", poster: "", rsvpUrl: "",
   photos: [], photoCredit: "",
 };
 

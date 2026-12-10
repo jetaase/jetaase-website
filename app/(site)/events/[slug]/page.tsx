@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import Gallery from "@/components/Gallery";
 import Poster from "@/components/Poster";
 import { readEvents } from "@/lib/content";
-import { formatEventDate, isValidDate, todayInEastern, toParagraphs } from "@/lib/events";
+import { eventDateText, isValidDate, todayInEastern, toParagraphs } from "@/lib/events";
 import Button from "@/components/Button";
 import styles from "./page.module.css";
 
@@ -33,7 +33,7 @@ export default async function EventPage({ params }: Params) {
   const event = findEvent((await params).slug);
   if (!event) notFound();
   const isPast = isValidDate(event.date) && event.date < todayInEastern(new Date());
-  const when = [formatEventDate(event.date, "long"), event.time].filter(Boolean).join(" · ");
+  const when = [eventDateText(event, "long"), event.time].filter(Boolean).join(" · ");
 
   return (
     <>

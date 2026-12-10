@@ -1,11 +1,11 @@
 import Link from "next/link";
-import { formatEventDate, photoCountLabel, type JetaaseEvent } from "@/lib/events";
+import { eventDateText, photoCountLabel, type JetaaseEvent } from "@/lib/events";
 import Poster from "./Poster";
 import styles from "./EventCard.module.css";
 
 export default function EventCard({ event, size = "default" }: { event: JetaaseEvent; size?: "default" | "small" }) {
   const small = size === "small";
-  const when = formatEventDate(event.date, small ? "month" : "day");
+  const when = eventDateText(event, small ? "month" : "day");
   const meta = [when, event.location.toUpperCase()].filter(Boolean).join(" · ");
   const photos = small ? event.photos.length : 0; // only past ("Looking back") cards show it
   return (
